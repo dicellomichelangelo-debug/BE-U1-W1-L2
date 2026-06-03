@@ -8,7 +8,7 @@ public class Main {
     }
 
     public static boolean annoBisestile(int anno){
-        return (anno % 4 == 0) && (anno % 100 == 0) && (anno % 400 == 0);
+        return (anno % 4 == 0 && anno % 100 != 0) || (anno % 400 == 0);
     }
 
     static void main(String[] args) {
